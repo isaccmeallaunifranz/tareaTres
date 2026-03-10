@@ -4,11 +4,12 @@ import { PLATFORM_ID, inject } from '@angular/core';
 import * as THREE from 'three';
 
 @Component({
-  selector: 'app-background360',
-  standalone: true,
-  templateUrl: './background360.component.html',
-  styleUrl: './background360.component.css'
-})
+    selector: 'app-background360',
+    standalone: true,
+    templateUrl: './background360.component.html',
+    styleUrls: ['./background360.component.css']   // 👈 plural
+  })
+  
 export class Background360Component implements AfterViewInit {
   @ViewChild('canvas') canvasRef!: ElementRef<HTMLCanvasElement>;
   

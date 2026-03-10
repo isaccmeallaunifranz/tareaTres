@@ -8,6 +8,6 @@ import { LoginFormComponent } from '../login-form/login-form.component';
   standalone: true,
   imports: [Background360Component, LoginButtonsComponent, LoginFormComponent],
   templateUrl: './login.component.html',
-  styleUrl: './login.component.css'
+  styleUrls: ['./login.component.css']   // 👈 corregido
 })
 export class LoginComponent {}

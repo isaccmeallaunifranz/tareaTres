@@ -1,16 +1,17 @@
 import { Component } from '@angular/core';
-import { FormBuilder, FormGroup } from '@angular/forms';
+import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-login-form',
+  standalone: true,
+  imports: [ReactiveFormsModule],
   templateUrl: './login-form.component.html',
   styleUrls: ['./login-form.component.css']
 })
-export class LoginComponent {
+export class LoginFormComponent {
   loginForm: FormGroup;
 
   constructor(private fb: FormBuilder) {
-    // Formulario sin validaciones
     this.loginForm = this.fb.group({
       email: [''],
       password: [''],
@@ -19,15 +20,7 @@ export class LoginComponent {
   }
 
   onSubmit() {
-    console.log('Datos ingresados:', this.loginForm.value);
+    console.log(this.loginForm.value);
     alert('Login exitoso con cualquier dato 🚀');
-  }
-
-  onGoogleLogin() {
-    alert('Login con Google (demo)');
-  }
-
-  onGithubLogin() {
-    alert('Login con GitHub (demo)');
   }
 }

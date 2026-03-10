@@ -1,51 +1,17 @@
-<div class="login-form-container">
-    <div class="form-card">
-      <h1 class="form-title">LOGIN</h1>
-  
-      <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
-        <div class="form-group">
-          <label for="email">Usuario / Email</label>
-          <input 
-            type="text" 
-            id="email" 
-            formControlName="email"
-            placeholder="Ingresa cualquier dato"
-          >
-        </div>
-  
-        <div class="form-group">
-          <label for="password">Contraseña</label>
-          <input 
-            type="text" 
-            id="password" 
-            formControlName="password"
-            placeholder="Ingresa cualquier dato"
-          >
-        </div>
-  
-        <div class="form-options">
-          <label class="remember-me">
-            <input type="checkbox" formControlName="rememberMe">
-            Recuérdame
-          </label>
-          <a href="javascript:void(0)" class="forgot-password">¿Olvidaste tu contraseña?</a>
-        </div>
-  
-        <button type="submit" class="btn-login">
-          INGRESAR
-        </button>
-      </form>
-  
-      <div class="divider">O</div>
-  
-      <div class="social-login">
-        <button type="button" class="btn-social google" (click)="onGoogleLogin()">Google</button>
-        <button type="button" class="btn-social github" (click)="onGithubLogin()">GitHub</button>
+<div class="form-overlay">
+    <h2>LOGIN</h2>
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <div class="form-group">
+        <label for="email">Usuario / Email</label>
+        <input type="text" id="email" formControlName="email" placeholder="Ingresa cualquier dato">
       </div>
   
-      <p class="signup-link">
-        ¿No tienes cuenta? <a href="javascript:void(0)">Regístrate aquí</a>
-      </p>
-    </div>
+      <div class="form-group">
+        <label for="password">Contraseña</label>
+        <input type="text" id="password" formControlName="password" placeholder="Ingresa cualquier dato">
+      </div>
+  
+      <button type="submit" class="btn-login">INGRESAR</button>
+    </form>
   </div>
   

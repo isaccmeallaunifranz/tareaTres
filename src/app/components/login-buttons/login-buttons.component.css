@@ -1,0 +1,50 @@
+.buttons-container {
+  position: fixed;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+  z-index: 10;
+}
+
+.btn {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-green {
+  background-color: #00ff00;
+  color: #000;
+}
+
+.btn-blue {
+  background-color: #0088ff;
+  color: #fff;
+}
+
+.btn-orange {
+  background-color: #ff8800;
+  color: #fff;
+}
+
+.btn-red {
+  background-color: #ff0000;
+  color: #fff;
+}

@@ -1,0 +1,7 @@
+<div class="buttons-container">
+  <button *ngFor="let btn of buttons" 
+          [class]="'btn btn-' + btn.color"
+          (click)="onButtonClick(btn.label)">
+    {{ btn.label }}
+  </button>
+</div>

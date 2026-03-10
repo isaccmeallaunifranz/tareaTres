@@ -1,8 +1,15 @@
 canvas {
-  display: block;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    z-index: -1;   /* 👈 aún más seguro, lo manda detrás de todo */
+  }
+  
+  canvas:active {
+    cursor: grabbing;
+  }
+  
